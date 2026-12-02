@@ -14,24 +14,24 @@
    <rerunImmediately>false</rerunImmediately>
    <testSuiteGuid>c354e820-5735-433d-8565-e3cf014b3bb4</testSuiteGuid>
    <testCaseLink>
-      <guid>daa622e2-ce09-439d-a971-b51a31b6fe8b</guid>
+      <guid>37e12c13-38c5-4cf3-9243-a0f02d93957d</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/EB-1 - Home loan offer and online application entry point/Home loan offer card appears in the homepage hero</testCaseId>
+      <testCaseId>Test Cases/EB-1 - Home loan offer and online application entry point/EB1 - Home loan offer card appears in the homepage hero</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>e3bb9c92-6c7f-4147-b7ea-c874bc41dc29</guid>
+      <guid>a32a8a1d-b5f5-4211-885a-2b82c414ab58</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/EB-1 - Home loan offer and online application entry point/Learn more scrolls to the home loans section</testCaseId>
+      <testCaseId>Test Cases/EB-1 - Home loan offer and online application entry point/EB1 - Apply for a home loan opens the registration form</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
-      <guid>225d5cab-43ad-40c9-98b2-c3a06a8a0bed</guid>
+      <guid>abda8cd6-fda9-4641-9c5e-29d8665a3ae0</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/EB-1 - Home loan offer and online application entry point/Apply for a home loan opens the registration form</testCaseId>
+      <testCaseId>Test Cases/EB-1 - Home loan offer and online application entry point/EB1 - Learn more scrolls to the home loans section</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
 </TestSuiteEntity>
