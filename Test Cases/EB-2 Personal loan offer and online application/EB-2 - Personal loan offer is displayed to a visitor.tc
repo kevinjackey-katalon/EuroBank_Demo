@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
-   <description>Verify Apply online opens the registration form in the same tab with Personal loan selected.</description>
-   <name>Apply online opens the personal loan registration form</name>
+   <description>As a visitor, verify the Personal loan section heading and description are visible without login or other precondition.</description>
+   <name>EB-2 - Personal loan offer is displayed to a visitor</name>
    <tag>GenAI</tag>
    <integratedEntity>
       <productName>TESTOPS</productName>
@@ -28,5 +28,5 @@
    <comment></comment>
    <origin>STUDIOASSIST</origin>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>825dc2f6-bd5e-4137-bd20-f2d30259188b</testCaseGuid>
+   <testCaseGuid>8673c3ce-a995-4162-81f0-d13f0f79d9e3</testCaseGuid>
 </TestCaseEntity>

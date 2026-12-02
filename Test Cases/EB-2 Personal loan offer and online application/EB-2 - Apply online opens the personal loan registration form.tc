@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
-   <description>Verify Learn more scrolls to the personal loan details on the same page and displays the expected detail text.</description>
-   <name>Learn more opens personal loan details on the same page</name>
+   <description>Verify Apply online opens the registration form in the same tab with Personal loan selected.</description>
+   <name>EB-2 - Apply online opens the personal loan registration form</name>
    <tag>GenAI</tag>
    <integratedEntity>
       <productName>TESTOPS</productName>
@@ -28,5 +28,5 @@
    <comment></comment>
    <origin>STUDIOASSIST</origin>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>3f132958-5649-4fa4-84cd-a519e9646e9c</testCaseGuid>
+   <testCaseGuid>825dc2f6-bd5e-4137-bd20-f2d30259188b</testCaseGuid>
 </TestCaseEntity>
